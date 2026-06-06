@@ -1,0 +1,8 @@
+<Solution>
+  <Project Path="SystemMonitor.ConsoleApp/SystemMonitor.ConsoleApp.csproj" />
+  <Project Path="SystemMonitor.Core/SystemMonitor.Core.csproj" />
+  <Project Path="SystemMonitor.Infrastructure/SystemMonitor.Infrastructure.csproj" />
+  <Project Path="SystemMonitor.Plugins.FileLogger/SystemMonitor.Plugins.FileLogger.csproj" />
+  <Project Path="SystemMonitor.Plugins.RestApi/SystemMonitor.Plugins.RestApi.csproj" />
+  <Project Path="SystemMonitor.Tests/SystemMonitor.Tests.csproj" />
+</Solution>
